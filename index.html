@@ -6,13 +6,17 @@
 <meta name="theme-color" content="#1e4ea8" />
 <meta name="description" content="Gallardo's House & Carpet Cleaning Service in San Diego, CA. Family business since 2010. House, Office and Carpet Cleaning. Book today!" />
 <title>Gallardo's House & Carpet Cleaning — San Diego, CA</title>
-<link rel="icon" type="image/png" href="logo.PNG" />
+<link rel="canonical" href="https://enriquetoscanoh94.github.io/gallardos-cleaning/" />
+<link rel="icon" type="image/png" href="logo.png" />
 
 <!-- Open Graph (Facebook, WhatsApp, iMessage previews) -->
 <meta property="og:type" content="website" />
+<meta property="og:url" content="https://enriquetoscanoh94.github.io/gallardos-cleaning/" />
 <meta property="og:title" content="Gallardo's House & Carpet Cleaning — San Diego, CA" />
 <meta property="og:description" content="Family business since 2010. House, Office and Carpet Cleaning in San Diego, CA. Call (619) 315-8991." />
-<meta property="og:image" content="foto2.jpeg" />
+<meta property="og:image" content="https://enriquetoscanoh94.github.io/gallardos-cleaning/assets/images/hero-living-room.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Gallardo's House & Carpet Cleaning Service" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:site_name" content="Gallardo's House & Carpet Cleaning" />
@@ -21,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Gallardo's House & Carpet Cleaning — San Diego, CA" />
 <meta name="twitter:description" content="Family business since 2010. House, Office and Carpet Cleaning in San Diego, CA." />
-<meta name="twitter:image" content="foto2.jpeg" />
+<meta name="twitter:image" content="https://enriquetoscanoh94.github.io/gallardos-cleaning/assets/images/hero-living-room.jpg" />
 
 <!-- Schema.org LocalBusiness (SEO local de Google) -->
 <script type="application/ld+json">
@@ -29,7 +33,8 @@
   "@context": "https://schema.org",
   "@type": "HouseCleaningService",
   "name": "Gallardo's House & Carpet Cleaning Service",
-  "image": "logo.PNG",
+  "url": "https://enriquetoscanoh94.github.io/gallardos-cleaning/",
+  "image": "https://enriquetoscanoh94.github.io/gallardos-cleaning/logo.png",
   "description": "Family-owned house, office and carpet cleaning service in San Diego, CA. Serving homes and businesses since 2010.",
   "telephone": "+1-619-315-8991",
   "email": "Gallardoscleaning555@gmail.com",
@@ -76,18 +81,21 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --blue:#1e4ea8;
+    --blue-2:#3b78e0;
     --blue-dark:#102d6b;
     --pink:#e94c89;
+    --pink-2:#ff7aa9;
     --pink-soft:#ffb3cd;
-    --bg:#0b1a3a;
-    --bg-card:#13265a;
     --text:#f4f6ff;
     --muted:#cdd5ef;
-    --gold:#ffd54a;
+    --fb-1:#1877f2;
+    --fb-2:#42a5f5;
+    --mail-1:#ff7a59;
+    --mail-2:#ffb84a;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -120,7 +128,7 @@
     color:var(--pink-soft);
   }
   .topbar a.call{
-    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    background:linear-gradient(135deg,var(--pink),var(--pink-2));
     color:#fff;padding:8px 12px;border-radius:999px;
     font-weight:600;box-shadow:0 6px 18px rgba(233,76,137,.35);
   }
@@ -175,9 +183,10 @@
     margin-top:14px;
     padding:9px 16px;
     border-radius:999px;
-    background:linear-gradient(135deg, rgba(233,76,137,.12), rgba(30,78,168,.12));
-    border:1px solid rgba(30,78,168,.15);
-    color:var(--blue-dark);font-weight:700;font-size:13px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.12);
+    color:var(--text);
+    font-weight:700;font-size:13px;
   }
   .since-pill .heart{color:var(--pink)}
 
@@ -222,12 +231,12 @@
   }
   .cta:active{transform:scale(.98)}
   .cta-call{
-    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    background:linear-gradient(135deg,var(--pink),var(--pink-2));
     color:#fff;
     box-shadow:0 10px 24px rgba(233,76,137,.4);
   }
   .cta-book{
-    background:linear-gradient(135deg,var(--blue),#3b78e0);
+    background:linear-gradient(135deg,var(--blue),var(--blue-2));
     color:#fff;
     box-shadow:0 10px 24px rgba(30,78,168,.4);
   }
@@ -271,7 +280,7 @@
     border:1px solid rgba(255,255,255,.06);
   }
   .services-card li::before{
-    content:"✔";
+    content:"\2714";
     color:var(--pink);
     background:rgba(233,76,137,.18);
     width:24px;height:24px;flex:0 0 24px;
@@ -308,6 +317,12 @@
     box-shadow:0 14px 30px rgba(0,0,0,.5);
     cursor:zoom-in;
     transition:transform .25s ease;
+    /* button reset */
+    font:inherit;color:inherit;padding:0;margin:0;width:auto;
+  }
+  .slide:focus-visible{
+    outline:3px solid var(--pink-2);
+    outline-offset:3px;
   }
   .slide:active{transform:scale(.98)}
   .slide img{
@@ -331,7 +346,7 @@
   }
   .badge-ba{
     position:absolute;top:10px;left:10px;z-index:2;
-    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    background:linear-gradient(135deg,var(--pink),var(--pink-2));
     color:#fff;font-size:11px;font-weight:700;
     padding:5px 10px;border-radius:99px;
     letter-spacing:.4px;
@@ -366,9 +381,10 @@
     width:8px;height:8px;border-radius:50%;
     background:rgba(255,255,255,.25);
     transition:background .2s ease, transform .2s ease;
+    border:none;padding:0;cursor:pointer;
   }
   .dot.active{
-    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    background:linear-gradient(135deg,var(--pink),var(--pink-2));
     transform:scale(1.4);
   }
 
@@ -397,6 +413,8 @@
     object-fit:contain;
     border-radius:14px;
     box-shadow:0 24px 60px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.08);
+  }
+  .lb-img-wrap img.lb-anim{
     animation:lbIn .35s cubic-bezier(.2,.9,.3,1.2);
   }
   @keyframes lbIn{
@@ -406,11 +424,10 @@
   .lb-close{
     position:absolute;top:14px;right:14px;
     width:46px;height:46px;border-radius:50%;
-    border:none;cursor:pointer;
+    border:1px solid rgba(255,255,255,.2);cursor:pointer;
     background:rgba(255,255,255,.12);
     color:#fff;font-size:24px;font-weight:700;
     backdrop-filter:blur(8px);
-    border:1px solid rgba(255,255,255,.2);
     display:flex;align-items:center;justify-content:center;
     z-index:10;
   }
@@ -418,11 +435,10 @@
   .lb-nav{
     position:absolute;top:50%;transform:translateY(-50%);
     width:52px;height:52px;border-radius:50%;
-    border:none;cursor:pointer;
+    border:1px solid rgba(255,255,255,.2);cursor:pointer;
     background:rgba(255,255,255,.12);
     color:#fff;font-size:26px;font-weight:700;
     backdrop-filter:blur(8px);
-    border:1px solid rgba(255,255,255,.2);
     display:flex;align-items:center;justify-content:center;
     z-index:10;
   }
@@ -500,12 +516,12 @@
     border-radius:12px;
     display:flex;align-items:center;justify-content:center;
     font-size:22px;
-    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    background:linear-gradient(135deg,var(--pink),var(--pink-2));
     box-shadow:0 6px 14px rgba(233,76,137,.35);
   }
-  .contact-item .ic.blue{background:linear-gradient(135deg,var(--blue),#3b78e0);box-shadow:0 6px 14px rgba(30,78,168,.4)}
-  .contact-item .ic.fb{background:linear-gradient(135deg,#1877f2,#42a5f5);box-shadow:0 6px 14px rgba(24,119,242,.4)}
-  .contact-item .ic.mail{background:linear-gradient(135deg,#ff7a59,#ffb84a);box-shadow:0 6px 14px rgba(255,122,89,.4)}
+  .contact-item .ic.blue{background:linear-gradient(135deg,var(--blue),var(--blue-2));box-shadow:0 6px 14px rgba(30,78,168,.4)}
+  .contact-item .ic.fb{background:linear-gradient(135deg,var(--fb-1),var(--fb-2));box-shadow:0 6px 14px rgba(24,119,242,.4)}
+  .contact-item .ic.mail{background:linear-gradient(135deg,var(--mail-1),var(--mail-2));box-shadow:0 6px 14px rgba(255,122,89,.4)}
   .contact-item .label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
   .contact-item .value{font-size:16px;font-weight:600;color:#fff;word-break:break-all}
 
@@ -520,7 +536,7 @@
     width:64px;margin:0 auto 10px;opacity:.9;
   }
 
-  /* Floating call button */
+  /* Floating call button (mobile only) */
   .floating-call{
     position:fixed;
     bottom:18px;left:50%;transform:translateX(-50%);
@@ -528,13 +544,13 @@
     display:inline-flex;align-items:center;gap:10px;
     padding:14px 22px;
     border-radius:999px;
-    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    background:linear-gradient(135deg,var(--pink),var(--pink-2));
     color:#fff;font-weight:700;font-size:15px;
     box-shadow:0 14px 30px rgba(233,76,137,.5), 0 4px 10px rgba(0,0,0,.25);
     border:2px solid rgba(255,255,255,.2);
   }
   .floating-call::before{
-    content:"📞";font-size:18px;
+    content:"\1F4DE";font-size:18px;
   }
 
   /* Desktop tweaks */
@@ -548,9 +564,21 @@
     .arrow{width:50px;height:50px;font-size:26px}
     .arrow.prev{left:-6px}
     .arrow.next{right:-6px}
+    footer{padding-bottom:40px}
+    .floating-call{display:none}
   }
   @media (min-width: 1100px){
     .slide{flex-basis:30%}
+  }
+
+  /* Respect motion preferences */
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{
+      animation-duration:0.01ms !important;
+      animation-iteration-count:1 !important;
+      transition-duration:0.01ms !important;
+      scroll-behavior:auto !important;
+    }
   }
 </style>
 </head>
@@ -559,29 +587,32 @@
   <!-- Top bar -->
   <div class="topbar">
     <span class="badge">⭐ Family Business · Since 2010</span>
-    <a class="call" href="tel:+16193158991">📞 Call</a>
+    <a class="call" href="tel:+16193158991" aria-label="Call (619) 315-8991">📞 Call</a>
   </div>
 
   <!-- HERO -->
   <header class="hero">
     <div class="hero-card">
       <div class="logo-wrap">
-        <img src="logo.PNG" alt="Gallardo's House & Carpet Cleaning logo" />
+        <img src="logo.png" alt="Gallardo's House & Carpet Cleaning logo"
+             width="300" height="300" fetchpriority="high" decoding="async" />
       </div>
       <h1 class="business-name">Gallardo's <span>House &amp; Carpet</span> Cleaning</h1>
       <div class="tagline">Professional Cleaning in San Diego, CA</div>
-      <div class="since-pill"><span class="heart">❤</span> A Family Business Since 2010</div>
+      <div class="since-pill"><span class="heart" aria-hidden="true">❤</span> A Family Business Since 2010</div>
     </div>
   </header>
 
   <!-- Hero photos -->
   <div class="hero-photos">
     <div class="photo">
-      <img src="foto2.jpeg" alt="Living room cleaned by Gallardo's" />
+      <img src="assets/images/hero-living-room.jpg" alt="Living room cleaned by Gallardo's"
+           width="600" height="800" fetchpriority="high" decoding="async" />
       <div class="cap">Living Room</div>
     </div>
     <div class="photo">
-      <img src="img17.jpeg" alt="Kitchen cleaned by Gallardo's" />
+      <img src="assets/images/hero-kitchen.jpg" alt="Kitchen cleaned by Gallardo's"
+           width="600" height="800" fetchpriority="high" decoding="async" />
       <div class="cap">Kitchen</div>
     </div>
   </div>
@@ -593,9 +624,9 @@
   </div>
 
   <!-- Services list -->
-  <section id="services">
-    <h2 class="section-title">Our <span class="accent">Services</span></h2>
-    <div class="divider"></div>
+  <section id="services" aria-labelledby="services-title">
+    <h2 id="services-title" class="section-title">Our <span class="accent">Services</span></h2>
+    <div class="divider" aria-hidden="true"></div>
     <p class="section-sub">Trusted by families and businesses across San Diego County.</p>
 
     <div class="services-card">
@@ -612,75 +643,142 @@
   </section>
 
   <!-- HOUSE CLEANING -->
-  <section id="house">
+  <section id="house" aria-labelledby="house-title">
     <div class="svc-head">
-      <span class="svc-icon">🏠</span>
-      <h2 class="section-title"><span class="accent">House</span> Cleaning Service</h2>
+      <span class="svc-icon" aria-hidden="true">🏠</span>
+      <h2 id="house-title" class="section-title"><span class="accent">House</span> Cleaning Service</h2>
     </div>
-    <div class="divider"></div>
+    <div class="divider" aria-hidden="true"></div>
     <p class="section-sub">Kitchens, bathrooms, bedrooms &amp; floors — sparkling clean, every time.</p>
 
     <div class="carousel" data-carousel>
-      <button class="arrow prev" aria-label="Previous">‹</button>
-      <button class="arrow next" aria-label="Next">›</button>
-      <div class="track">
-        <div class="slide"><img src="img.jpeg" alt="Bedroom cleaning" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><img src="img16.jpeg" alt="Kitchen cleaning" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><img src="img0.jpeg" alt="Bathroom cleaning" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><img src="img3.jpeg" alt="Bathroom sink cleaning" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img15.jpeg" alt="Kitchen before and after" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img14.jpeg" alt="Sink before and after" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img13.jpeg" alt="Stove top before and after" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img8.jpeg" alt="Floor before and after" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><img src="img6.jpeg" alt="Kitchen detail" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><img src="im2.jpeg" alt="Kitchen sink shining" /><span class="zoom-hint">🔍 Tap</span></div>
+      <button class="arrow prev" type="button" aria-label="Previous image">‹</button>
+      <button class="arrow next" type="button" aria-label="Next image">›</button>
+      <div class="track" role="list">
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Bedroom cleaning">
+          <img src="assets/images/house-bedroom.jpg" alt="Bedroom cleaning" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Kitchen cleaning">
+          <img src="assets/images/house-kitchen.jpg" alt="Kitchen cleaning" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Bathroom cleaning">
+          <img src="assets/images/house-bathroom.jpg" alt="Bathroom cleaning" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Bathroom sink cleaning">
+          <img src="assets/images/house-bathroom-sink.jpg" alt="Bathroom sink cleaning" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Kitchen before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/house-kitchen-before-after.jpg" alt="Kitchen before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Sink before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/house-sink-before-after.jpg" alt="Sink before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Stove top before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/house-stove-before-after.jpg" alt="Stove top before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Floor before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/house-floor-before-after.jpg" alt="Floor before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Kitchen detail">
+          <img src="assets/images/house-kitchen-detail.jpg" alt="Kitchen detail" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Kitchen sink shining">
+          <img src="assets/images/house-kitchen-sink-shine.jpg" alt="Kitchen sink shining" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
       </div>
-      <div class="dots"></div>
+      <div class="dots" role="tablist" aria-label="Carousel pagination"></div>
     </div>
   </section>
 
   <!-- OFFICE CLEANING -->
-  <section id="office">
+  <section id="office" aria-labelledby="office-title">
     <div class="svc-head">
-      <span class="svc-icon">🏢</span>
-      <h2 class="section-title"><span class="accent">Office</span> &amp; Commercial Cleaning</h2>
+      <span class="svc-icon" aria-hidden="true">🏢</span>
+      <h2 id="office-title" class="section-title"><span class="accent">Office</span> &amp; Commercial Cleaning</h2>
     </div>
-    <div class="divider"></div>
+    <div class="divider" aria-hidden="true"></div>
     <p class="section-sub">Offices, restrooms and commercial kitchens cleaned to professional standards.</p>
 
     <div class="carousel" data-carousel>
-      <button class="arrow prev" aria-label="Previous">‹</button>
-      <button class="arrow next" aria-label="Next">›</button>
-      <div class="track">
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img10.jpeg" alt="Commercial oven before and after" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img12.jpeg" alt="Oven deep cleaning before and after" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img9.jpeg" alt="Commercial restroom before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+      <button class="arrow prev" type="button" aria-label="Previous image">‹</button>
+      <button class="arrow next" type="button" aria-label="Next image">›</button>
+      <div class="track" role="list">
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Commercial oven before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/office-oven-before-after-01.jpg" alt="Commercial oven before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Oven deep cleaning before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/office-oven-before-after-02.jpg" alt="Oven deep cleaning before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Commercial restroom before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/office-restroom-before-after.jpg" alt="Commercial restroom before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
       </div>
-      <div class="dots"></div>
+      <div class="dots" role="tablist" aria-label="Carousel pagination"></div>
     </div>
   </section>
 
   <!-- CARPET CLEANING -->
-  <section id="carpet">
+  <section id="carpet" aria-labelledby="carpet-title">
     <div class="svc-head">
-      <span class="svc-icon">🧼</span>
-      <h2 class="section-title"><span class="accent">Carpet</span> Cleaning Service</h2>
+      <span class="svc-icon" aria-hidden="true">🧼</span>
+      <h2 id="carpet-title" class="section-title"><span class="accent">Carpet</span> Cleaning Service</h2>
     </div>
-    <div class="divider"></div>
+    <div class="divider" aria-hidden="true"></div>
     <p class="section-sub">Carpets, rugs, sofas, chairs &amp; upholstery — deep cleaned and restored.</p>
 
     <div class="carousel" data-carousel>
-      <button class="arrow prev" aria-label="Previous">‹</button>
-      <button class="arrow next" aria-label="Next">›</button>
-      <div class="track">
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="foto.jpeg" alt="Carpet before and after" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img1.jpeg" alt="Carpet before and after living room" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><span class="badge-ba">Before / After</span><img src="img7.jpeg" alt="Rug before and after" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><img src="img4.jpeg" alt="Clean carpet" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><img src="img5.jpeg" alt="Clean sofa" /><span class="zoom-hint">🔍 Tap</span></div>
-        <div class="slide"><img src="WhatsApp-Image-2026-06-11.jpeg" alt="Sofa cleaned by Gallardo's" /><span class="zoom-hint">🔍 Tap</span></div>
+      <button class="arrow prev" type="button" aria-label="Previous image">‹</button>
+      <button class="arrow next" type="button" aria-label="Next image">›</button>
+      <div class="track" role="list">
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Carpet before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/carpet-before-after-01.jpg" alt="Carpet before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Carpet before and after living room">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/carpet-living-room-before-after.jpg" alt="Carpet before and after living room" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Rug before and after">
+          <span class="badge-ba">Before / After</span>
+          <img src="assets/images/carpet-rug-before-after.jpg" alt="Rug before and after" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Clean carpet">
+          <img src="assets/images/carpet-clean.jpg" alt="Clean carpet" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Clean sofa">
+          <img src="assets/images/sofa-clean.jpg" alt="Clean sofa" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
+        <button type="button" class="slide" role="listitem" aria-label="Open image: Sofa cleaned detail">
+          <img src="assets/images/sofa-cleaned-detail.jpg" alt="Sofa cleaned by Gallardo's" width="600" height="750" loading="lazy" decoding="async" />
+          <span class="zoom-hint" aria-hidden="true">🔍 Tap</span>
+        </button>
       </div>
-      <div class="dots"></div>
+      <div class="dots" role="tablist" aria-label="Carousel pagination"></div>
     </div>
   </section>
 
@@ -695,19 +793,19 @@
 
   <!-- Service area -->
   <section class="area">
-    <h3><span class="pin">📍</span> San Diego, CA &amp; Surrounding Areas</h3>
+    <h3><span class="pin" aria-hidden="true">📍</span> San Diego, CA &amp; Surrounding Areas</h3>
     <p>We proudly serve homes and businesses across San Diego County.</p>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact">
-    <h2 class="section-title">Book Your <span class="accent">Cleaning</span> Today</h2>
-    <div class="divider"></div>
+  <section id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title" class="section-title">Book Your <span class="accent">Cleaning</span> Today</h2>
+    <div class="divider" aria-hidden="true"></div>
     <p class="section-sub">Call, message or follow us — we'd love to help.</p>
 
     <div class="contact-grid">
       <a class="contact-item" href="tel:+16193158991">
-        <div class="ic">📞</div>
+        <div class="ic" aria-hidden="true">📞</div>
         <div>
           <div class="label">Call us</div>
           <div class="value">(619) 315-8991</div>
@@ -715,7 +813,7 @@
       </a>
 
       <a class="contact-item" href="sms:+16193158991">
-        <div class="ic blue">💬</div>
+        <div class="ic blue" aria-hidden="true">💬</div>
         <div>
           <div class="label">Text us</div>
           <div class="value">(619) 315-8991</div>
@@ -723,23 +821,23 @@
       </a>
 
       <a class="contact-item" href="mailto:Gallardoscleaning555@gmail.com">
-        <div class="ic mail">✉️</div>
+        <div class="ic mail" aria-hidden="true">✉️</div>
         <div>
           <div class="label">Email</div>
           <div class="value">Gallardoscleaning555@gmail.com</div>
         </div>
       </a>
 
-      <a class="contact-item" href="https://www.facebook.com/carpetandjanitorialservices" target="_blank" rel="noopener">
-        <div class="ic fb">f</div>
+      <a class="contact-item" href="https://www.facebook.com/carpetandjanitorialservices" target="_blank" rel="noopener noreferrer">
+        <div class="ic fb" aria-hidden="true">f</div>
         <div>
           <div class="label">Facebook</div>
           <div class="value">Gallardo’s House &amp; Carpet Cleaning Service</div>
         </div>
       </a>
 
-      <a class="contact-item" href="https://www.google.com/maps/place/Gallardo%E2%80%99s+House+%26+Carpet+Cleaning+Service/@33.0172666,-116.8460104,15z/data=!4m6!3m5!1s0x80d9558537f7752d:0xe6003d68c06fe4a0!8m2!3d33.0172666!4d-116.8460104!16s%2Fg%2F11g_z33zjj" target="_blank" rel="noopener">
-        <div class="ic blue">📍</div>
+      <a class="contact-item" href="https://www.google.com/maps/place/Gallardo%E2%80%99s+House+%26+Carpet+Cleaning+Service/@33.0172666,-116.8460104,15z/data=!4m6!3m5!1s0x80d9558537f7752d:0xe6003d68c06fe4a0!8m2!3d33.0172666!4d-116.8460104!16s%2Fg%2F11g_z33zjj" target="_blank" rel="noopener noreferrer">
+        <div class="ic blue" aria-hidden="true">📍</div>
         <div>
           <div class="label">Find us on Google Maps</div>
           <div class="value">San Diego, CA</div>
@@ -750,21 +848,21 @@
 
   <!-- Footer -->
   <footer>
-    <img class="mini-logo" src="logo.PNG" alt="Gallardo's logo small" />
+    <img class="mini-logo" src="logo.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
     <div>© <span id="yr"></span> Gallardo's House &amp; Carpet Cleaning Service</div>
     <div style="margin-top:4px">Family Business · San Diego, CA · Since 2010</div>
   </footer>
 
-  <!-- Floating call button -->
-  <a class="floating-call" href="tel:+16193158991">Call Now</a>
+  <!-- Floating call button (mobile only) -->
+  <a class="floating-call" href="tel:+16193158991" aria-label="Call us now">Call Now</a>
 
   <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
     <div class="lb-count" id="lbCount">1 / 1</div>
-    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
-    <button class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close">✕</button>
+    <button class="lb-nav prev" id="lbPrev" type="button" aria-label="Previous image">‹</button>
     <div class="lb-img-wrap"><img id="lbImg" src="" alt="" /></div>
-    <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+    <button class="lb-nav next" id="lbNext" type="button" aria-label="Next image">›</button>
   </div>
 
   <script>
@@ -772,15 +870,18 @@
 
     /* ---------- Carousels ---------- */
     document.querySelectorAll('[data-carousel]').forEach(carousel => {
-      const track = carousel.querySelector('.track');
+      const track  = carousel.querySelector('.track');
       const slides = [...carousel.querySelectorAll('.slide')];
-      const prev = carousel.querySelector('.arrow.prev');
-      const next = carousel.querySelector('.arrow.next');
+      const prev   = carousel.querySelector('.arrow.prev');
+      const next   = carousel.querySelector('.arrow.next');
       const dotsBox = carousel.querySelector('.dots');
+      let scrollTimer;
 
       slides.forEach((_, i) => {
-        const d = document.createElement('span');
+        const d = document.createElement('button');
+        d.type = 'button';
         d.className = 'dot' + (i === 0 ? ' active' : '');
+        d.setAttribute('aria-label', 'Go to image ' + (i + 1));
         d.addEventListener('click', () => scrollToIdx(i));
         dotsBox.appendChild(d);
       });
@@ -799,7 +900,10 @@
       function scrollToIdx(i){
         i = Math.max(0, Math.min(slides.length - 1, i));
         const s = slides[i];
-        track.scrollTo({ left: s.offsetLeft - (track.clientWidth - s.clientWidth) / 2, behavior: 'smooth' });
+        track.scrollTo({
+          left: s.offsetLeft - (track.clientWidth - s.clientWidth) / 2,
+          behavior: 'smooth'
+        });
       }
       function updateUI(){
         const i = currentIdx();
@@ -809,29 +913,37 @@
       }
       prev.addEventListener('click', () => scrollToIdx(currentIdx() - 1));
       next.addEventListener('click', () => scrollToIdx(currentIdx() + 1));
-      track.addEventListener('scroll', () => { clearTimeout(track._t); track._t = setTimeout(updateUI, 80); });
+      track.addEventListener('scroll', () => {
+        clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(updateUI, 80);
+      });
       updateUI();
     });
 
     /* ---------- Lightbox ---------- */
-    const lb = document.getElementById('lightbox');
-    const lbImg = document.getElementById('lbImg');
+    const lb      = document.getElementById('lightbox');
+    const lbImg   = document.getElementById('lbImg');
     const lbCount = document.getElementById('lbCount');
     const lbClose = document.getElementById('lbClose');
-    const lbPrev = document.getElementById('lbPrev');
-    const lbNext = document.getElementById('lbNext');
+    const lbPrev  = document.getElementById('lbPrev');
+    const lbNext  = document.getElementById('lbNext');
 
     let lbList = [];
-    let lbIdx = 0;
+    let lbIdx  = 0;
+    let lbFocusReturn = null;
 
     document.querySelectorAll('[data-carousel]').forEach(carousel => {
-      const imgs = [...carousel.querySelectorAll('.slide img')];
-      const sources = imgs.map(i => ({ src: i.getAttribute('src'), alt: i.getAttribute('alt') || '' }));
-      imgs.forEach((img, i) => {
-        img.parentElement.addEventListener('click', e => {
+      const slides = [...carousel.querySelectorAll('.slide')];
+      const sources = slides.map(s => {
+        const img = s.querySelector('img');
+        return { src: img.getAttribute('src'), alt: img.getAttribute('alt') || '' };
+      });
+      slides.forEach((slide, i) => {
+        slide.addEventListener('click', e => {
           if (e.target.closest('.arrow')) return;
           lbList = sources;
-          lbIdx = i;
+          lbIdx  = i;
+          lbFocusReturn = slide;
           showLB();
         });
       });
@@ -844,18 +956,20 @@
       lbCount.textContent = (lbIdx + 1) + ' / ' + lbList.length;
       lbPrev.style.visibility = lbList.length > 1 ? 'visible' : 'hidden';
       lbNext.style.visibility = lbList.length > 1 ? 'visible' : 'hidden';
+      lbImg.classList.add('lb-anim');
       lb.classList.add('open');
       document.body.style.overflow = 'hidden';
+      lbClose.focus();
     }
     function closeLB(){
       lb.classList.remove('open');
       document.body.style.overflow = '';
+      if (lbFocusReturn) lbFocusReturn.focus();
     }
     function navLB(dir){
       lbIdx = (lbIdx + dir + lbList.length) % lbList.length;
-      lbImg.style.animation = 'none';
+      lbImg.classList.remove('lb-anim');
       void lbImg.offsetWidth;
-      lbImg.style.animation = '';
       showLB();
     }
     lbClose.addEventListener('click', closeLB);
@@ -864,8 +978,8 @@
     lb.addEventListener('click', e => { if (e.target === lb) closeLB(); });
     document.addEventListener('keydown', e => {
       if (!lb.classList.contains('open')) return;
-      if (e.key === 'Escape') closeLB();
-      if (e.key === 'ArrowLeft') navLB(-1);
+      if (e.key === 'Escape')     closeLB();
+      if (e.key === 'ArrowLeft')  navLB(-1);
       if (e.key === 'ArrowRight') navLB(1);
     });
 

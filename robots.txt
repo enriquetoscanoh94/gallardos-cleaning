@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enriquetoscanoh94.github.io/gallardos-cleaning/sitemap.xml
