@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#1e4ea8" />
+<meta name="description" content="Gallardo's House & Carpet Cleaning Service in San Diego, CA. Family business since 2010. House, Office and Carpet Cleaning. Book today!" />
+<title>Gallardo's House & Carpet Cleaning — San Diego, CA</title>
+<link rel="icon" type="image/png" href="logo.PNG" />
+
+<!-- Open Graph (Facebook, WhatsApp, iMessage previews) -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Gallardo's House & Carpet Cleaning — San Diego, CA" />
+<meta property="og:description" content="Family business since 2010. House, Office and Carpet Cleaning in San Diego, CA. Call (619) 315-8991." />
+<meta property="og:image" content="foto2.jpeg" />
+<meta property="og:image:alt" content="Gallardo's House & Carpet Cleaning Service" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Gallardo's House & Carpet Cleaning" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Gallardo's House & Carpet Cleaning — San Diego, CA" />
+<meta name="twitter:description" content="Family business since 2010. House, Office and Carpet Cleaning in San Diego, CA." />
+<meta name="twitter:image" content="foto2.jpeg" />
+
+<!-- Schema.org LocalBusiness (SEO local de Google) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HouseCleaningService",
+  "name": "Gallardo's House & Carpet Cleaning Service",
+  "image": "logo.PNG",
+  "description": "Family-owned house, office and carpet cleaning service in San Diego, CA. Serving homes and businesses since 2010.",
+  "telephone": "+1-619-315-8991",
+  "email": "Gallardoscleaning555@gmail.com",
+  "priceRange": "$$",
+  "foundingDate": "2010",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Diego",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.0172666,
+    "longitude": -116.8460104
+  },
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "San Diego County, CA"
+  },
+  "sameAs": [
+    "https://www.facebook.com/carpetandjanitorialservices",
+    "https://www.google.com/maps/place/Gallardo%E2%80%99s+House+%26+Carpet+Cleaning+Service/@33.0172666,-116.8460104,15z/data=!4m6!3m5!1s0x80d9558537f7752d:0xe6003d68c06fe4a0!8m2!3d33.0172666!4d-116.8460104!16s%2Fg%2F11g_z33zjj"
+  ],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "08:00",
+    "closes": "18:00"
+  }],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Cleaning Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Cleaning" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apartment, Condo & Airbnb Cleaning" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "General or Deep Cleaning" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Cleaning" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Office Cleaning" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Carpet Cleaning" } }
+    ]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#1e4ea8;
+    --blue-dark:#102d6b;
+    --pink:#e94c89;
+    --pink-soft:#ffb3cd;
+    --bg:#0b1a3a;
+    --bg-card:#13265a;
+    --text:#f4f6ff;
+    --muted:#cdd5ef;
+    --gold:#ffd54a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--text);
+    background:
+      radial-gradient(1200px 600px at 50% -10%, rgba(233,76,137,.18), transparent 60%),
+      radial-gradient(900px 500px at 100% 30%, rgba(30,78,168,.45), transparent 60%),
+      linear-gradient(180deg,#08153a 0%, #0b1a3a 40%, #08153a 100%);
+    min-height:100vh;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit;text-decoration:none}
+
+  /* Top bar */
+  .topbar{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:10px 16px;
+    font-size:13px;font-weight:500;
+    background:rgba(8,21,58,.7);
+    backdrop-filter: blur(6px);
+    position:sticky;top:0;z-index:50;
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  .topbar .badge{
+    display:inline-flex;align-items:center;gap:6px;
+    color:var(--pink-soft);
+  }
+  .topbar a.call{
+    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    color:#fff;padding:8px 12px;border-radius:999px;
+    font-weight:600;box-shadow:0 6px 18px rgba(233,76,137,.35);
+  }
+
+  /* Hero */
+  .hero{
+    text-align:center;
+    padding:24px 16px 12px;
+  }
+  .hero-card{
+    position:relative;
+    max-width:520px;
+    margin:0 auto;
+    padding:28px 22px 26px;
+    border-radius:26px;
+    background:transparent;
+  }
+  .logo-wrap{
+    margin:0 auto;
+    max-width:300px;
+    filter: drop-shadow(0 10px 24px rgba(30,78,168,.25));
+    animation: float 5s ease-in-out infinite;
+  }
+  @keyframes float{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-6px)}
+  }
+  .business-name{
+    font-family:'Playfair Display',serif;
+    font-weight:800;
+    font-size:clamp(24px,6.5vw,34px);
+    margin-top:10px;
+    line-height:1.15;
+    letter-spacing:.3px;
+    color:#ffffff;
+    text-shadow:0 2px 12px rgba(233,76,137,.35);
+  }
+  .business-name span{
+    background:linear-gradient(135deg,var(--pink),#c4366e);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .tagline{
+    color:var(--pink-soft);
+    margin-top:8px;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.8px;
+    text-transform:uppercase;
+  }
+  .since-pill{
+    display:inline-flex;align-items:center;gap:8px;
+    margin-top:14px;
+    padding:9px 16px;
+    border-radius:999px;
+    background:linear-gradient(135deg, rgba(233,76,137,.12), rgba(30,78,168,.12));
+    border:1px solid rgba(30,78,168,.15);
+    color:var(--blue-dark);font-weight:700;font-size:13px;
+  }
+  .since-pill .heart{color:var(--pink)}
+
+  /* Hero photos */
+  .hero-photos{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    padding:18px 12px 6px;
+  }
+  .hero-photos .photo{
+    position:relative;
+    border-radius:14px;
+    overflow:hidden;
+    aspect-ratio: 3/4;
+    box-shadow:0 12px 28px rgba(0,0,0,.45);
+    border:2px solid rgba(255,255,255,.08);
+  }
+  .hero-photos .photo img{width:100%;height:100%;object-fit:cover}
+  .hero-photos .photo::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, transparent 55%, rgba(0,0,0,.55));
+  }
+  .photo .cap{
+    position:absolute;left:10px;bottom:10px;z-index:2;
+    color:#fff;font-weight:600;font-size:13px;
+    text-shadow:0 2px 6px rgba(0,0,0,.6);
+  }
+
+  /* CTA */
+  .cta-row{
+    display:grid;gap:10px;
+    padding:18px;
+  }
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    padding:16px 18px;
+    border-radius:14px;
+    font-weight:700;font-size:16px;
+    text-align:center;
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .cta:active{transform:scale(.98)}
+  .cta-call{
+    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    color:#fff;
+    box-shadow:0 10px 24px rgba(233,76,137,.4);
+  }
+  .cta-book{
+    background:linear-gradient(135deg,var(--blue),#3b78e0);
+    color:#fff;
+    box-shadow:0 10px 24px rgba(30,78,168,.4);
+  }
+
+  /* Sections */
+  section{padding:30px 18px}
+  .section-title{
+    font-family:'Playfair Display',serif;
+    font-size:26px;font-weight:800;
+    text-align:center;
+    margin-bottom:6px;
+  }
+  .section-title .accent{
+    background:linear-gradient(135deg,var(--pink),var(--pink-soft));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .section-sub{
+    text-align:center;color:var(--muted);font-size:14px;
+    max-width:520px;margin:0 auto 18px;
+  }
+  .divider{
+    width:60px;height:4px;border-radius:99px;
+    background:linear-gradient(90deg,var(--blue),var(--pink));
+    margin:6px auto 16px;
+  }
+
+  /* Services list */
+  .services-card{
+    background:linear-gradient(160deg, rgba(30,78,168,.25), rgba(233,76,137,.15));
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:18px;
+    padding:18px;
+    box-shadow:0 16px 36px rgba(0,0,0,.35);
+  }
+  .services-card ul{list-style:none;display:grid;gap:10px}
+  .services-card li{
+    display:flex;align-items:flex-start;gap:10px;
+    font-size:15px;font-weight:500;
+    background:rgba(255,255,255,.04);
+    padding:11px 12px;border-radius:12px;
+    border:1px solid rgba(255,255,255,.06);
+  }
+  .services-card li::before{
+    content:"✔";
+    color:var(--pink);
+    background:rgba(233,76,137,.18);
+    width:24px;height:24px;flex:0 0 24px;
+    border-radius:8px;display:inline-flex;align-items:center;justify-content:center;
+    font-size:13px;font-weight:700;
+  }
+
+  /* Carousels */
+  .carousel{
+    position:relative;
+    margin-top:16px;
+  }
+  .track{
+    display:flex;
+    gap:14px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    scroll-snap-type:x mandatory;
+    scroll-behavior:smooth;
+    -webkit-overflow-scrolling:touch;
+    padding:6px 8px 18px;
+    scrollbar-width:none;
+  }
+  .track::-webkit-scrollbar{display:none}
+  .slide{
+    flex:0 0 78%;
+    scroll-snap-align:center;
+    position:relative;
+    border-radius:18px;
+    overflow:hidden;
+    aspect-ratio:4/5;
+    border:1px solid rgba(255,255,255,.1);
+    background:#0f1e4a;
+    box-shadow:0 14px 30px rgba(0,0,0,.5);
+    cursor:zoom-in;
+    transition:transform .25s ease;
+  }
+  .slide:active{transform:scale(.98)}
+  .slide img{
+    width:100%;height:100%;
+    object-fit:cover;
+    transition:transform .4s ease;
+  }
+  .slide::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45));
+    pointer-events:none;
+  }
+  .slide .zoom-hint{
+    position:absolute;bottom:10px;right:10px;
+    background:rgba(0,0,0,.55);
+    color:#fff;font-size:12px;font-weight:600;
+    padding:6px 10px;border-radius:999px;
+    backdrop-filter:blur(4px);
+    display:flex;align-items:center;gap:5px;
+    z-index:2;
+  }
+  .badge-ba{
+    position:absolute;top:10px;left:10px;z-index:2;
+    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    color:#fff;font-size:11px;font-weight:700;
+    padding:5px 10px;border-radius:99px;
+    letter-spacing:.4px;
+    box-shadow:0 4px 10px rgba(0,0,0,.45);
+  }
+  /* Carousel arrows */
+  .arrow{
+    position:absolute;top:50%;transform:translateY(-50%);
+    width:44px;height:44px;
+    border-radius:50%;
+    border:none;
+    background:rgba(255,255,255,.95);
+    color:var(--blue-dark);
+    font-size:22px;font-weight:700;
+    cursor:pointer;
+    box-shadow:0 8px 20px rgba(0,0,0,.45);
+    display:flex;align-items:center;justify-content:center;
+    z-index:5;
+    transition:transform .15s ease, background .2s ease;
+  }
+  .arrow:hover{background:#fff;transform:translateY(-50%) scale(1.06)}
+  .arrow:active{transform:translateY(-50%) scale(.95)}
+  .arrow.prev{left:6px}
+  .arrow.next{right:6px}
+  .arrow:disabled{opacity:.35;cursor:default}
+  /* Dots */
+  .dots{
+    display:flex;justify-content:center;gap:6px;
+    margin-top:4px;
+  }
+  .dot{
+    width:8px;height:8px;border-radius:50%;
+    background:rgba(255,255,255,.25);
+    transition:background .2s ease, transform .2s ease;
+  }
+  .dot.active{
+    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    transform:scale(1.4);
+  }
+
+  /* Lightbox */
+  .lightbox{
+    position:fixed;inset:0;z-index:200;
+    background:rgba(5,10,28,.95);
+    backdrop-filter:blur(8px);
+    display:none;
+    align-items:center;justify-content:center;
+    padding:20px;
+    opacity:0;
+    transition:opacity .25s ease;
+  }
+  .lightbox.open{display:flex;opacity:1}
+  .lb-img-wrap{
+    position:relative;
+    max-width:min(96vw, 1100px);
+    max-height:88vh;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .lb-img-wrap img{
+    max-width:100%;
+    max-height:88vh;
+    width:auto;height:auto;
+    object-fit:contain;
+    border-radius:14px;
+    box-shadow:0 24px 60px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.08);
+    animation:lbIn .35s cubic-bezier(.2,.9,.3,1.2);
+  }
+  @keyframes lbIn{
+    from{opacity:0;transform:scale(.92)}
+    to{opacity:1;transform:scale(1)}
+  }
+  .lb-close{
+    position:absolute;top:14px;right:14px;
+    width:46px;height:46px;border-radius:50%;
+    border:none;cursor:pointer;
+    background:rgba(255,255,255,.12);
+    color:#fff;font-size:24px;font-weight:700;
+    backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.2);
+    display:flex;align-items:center;justify-content:center;
+    z-index:10;
+  }
+  .lb-close:hover{background:rgba(255,255,255,.2)}
+  .lb-nav{
+    position:absolute;top:50%;transform:translateY(-50%);
+    width:52px;height:52px;border-radius:50%;
+    border:none;cursor:pointer;
+    background:rgba(255,255,255,.12);
+    color:#fff;font-size:26px;font-weight:700;
+    backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.2);
+    display:flex;align-items:center;justify-content:center;
+    z-index:10;
+  }
+  .lb-nav:hover{background:rgba(255,255,255,.22)}
+  .lb-nav.prev{left:14px}
+  .lb-nav.next{right:14px}
+  .lb-count{
+    position:absolute;top:18px;left:18px;
+    color:#fff;font-weight:600;font-size:13px;
+    background:rgba(0,0,0,.45);
+    padding:6px 12px;border-radius:999px;
+    backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.12);
+  }
+
+  /* Service header with icon */
+  .svc-head{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    margin-bottom:6px;
+  }
+  .svc-icon{
+    font-size:28px;
+    filter:drop-shadow(0 4px 8px rgba(0,0,0,.4));
+  }
+
+  /* About / Family */
+  .family{
+    text-align:center;
+    background:linear-gradient(160deg, rgba(233,76,137,.18), rgba(30,78,168,.18));
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    padding:26px 20px;
+    margin:0 4px;
+  }
+  .family h3{
+    font-family:'Playfair Display',serif;
+    font-size:24px;margin-bottom:8px;
+  }
+  .family p{color:var(--muted);font-size:15px}
+  .family .year{
+    display:inline-block;margin-top:12px;
+    font-size:36px;font-weight:800;
+    background:linear-gradient(135deg,var(--pink),var(--pink-soft));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    font-family:'Playfair Display',serif;
+  }
+
+  /* Area */
+  .area{
+    text-align:center;
+    padding:24px 18px;
+  }
+  .area h3{
+    font-family:'Playfair Display',serif;
+    font-size:22px;margin-bottom:6px;
+  }
+  .area p{color:var(--muted);font-size:15px}
+  .pin{color:var(--pink);font-size:20px}
+
+  /* Contact */
+  .contact-grid{
+    display:grid;gap:12px;margin-top:14px;
+  }
+  .contact-item{
+    display:flex;align-items:center;gap:14px;
+    padding:14px 16px;
+    border-radius:14px;
+    background:linear-gradient(160deg, rgba(30,78,168,.25), rgba(233,76,137,.1));
+    border:1px solid rgba(255,255,255,.1);
+    transition:transform .15s ease;
+  }
+  .contact-item:active{transform:scale(.98)}
+  .contact-item .ic{
+    width:44px;height:44px;flex:0 0 44px;
+    border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:22px;
+    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    box-shadow:0 6px 14px rgba(233,76,137,.35);
+  }
+  .contact-item .ic.blue{background:linear-gradient(135deg,var(--blue),#3b78e0);box-shadow:0 6px 14px rgba(30,78,168,.4)}
+  .contact-item .ic.fb{background:linear-gradient(135deg,#1877f2,#42a5f5);box-shadow:0 6px 14px rgba(24,119,242,.4)}
+  .contact-item .ic.mail{background:linear-gradient(135deg,#ff7a59,#ffb84a);box-shadow:0 6px 14px rgba(255,122,89,.4)}
+  .contact-item .label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  .contact-item .value{font-size:16px;font-weight:600;color:#fff;word-break:break-all}
+
+  /* Footer */
+  footer{
+    text-align:center;
+    padding:26px 18px 100px;
+    color:var(--muted);
+    font-size:13px;
+  }
+  footer .mini-logo{
+    width:64px;margin:0 auto 10px;opacity:.9;
+  }
+
+  /* Floating call button */
+  .floating-call{
+    position:fixed;
+    bottom:18px;left:50%;transform:translateX(-50%);
+    z-index:80;
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 22px;
+    border-radius:999px;
+    background:linear-gradient(135deg,var(--pink),#ff7aa9);
+    color:#fff;font-weight:700;font-size:15px;
+    box-shadow:0 14px 30px rgba(233,76,137,.5), 0 4px 10px rgba(0,0,0,.25);
+    border:2px solid rgba(255,255,255,.2);
+  }
+  .floating-call::before{
+    content:"📞";font-size:18px;
+  }
+
+  /* Desktop tweaks */
+  @media (min-width: 760px){
+    .hero{padding:48px 24px 12px}
+    .logo-wrap{max-width:420px}
+    .hero-photos{max-width:760px;margin:0 auto;gap:16px}
+    .cta-row{grid-template-columns:1fr 1fr;max-width:680px;margin:0 auto}
+    section{max-width:920px;margin:0 auto}
+    .slide{flex-basis:42%;aspect-ratio:4/5}
+    .arrow{width:50px;height:50px;font-size:26px}
+    .arrow.prev{left:-6px}
+    .arrow.next{right:-6px}
+  }
+  @media (min-width: 1100px){
+    .slide{flex-basis:30%}
+  }
+</style>
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <span class="badge">⭐ Family Business · Since 2010</span>
+    <a class="call" href="tel:+16193158991">📞 Call</a>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-card">
+      <div class="logo-wrap">
+        <img src="logo.PNG" alt="Gallardo's House & Carpet Cleaning logo" />
+      </div>
+      <h1 class="business-name">Gallardo's <span>House &amp; Carpet</span> Cleaning</h1>
+      <div class="tagline">Professional Cleaning in San Diego, CA</div>
+      <div class="since-pill"><span class="heart">❤</span> A Family Business Since 2010</div>
+    </div>
+  </header>
+
+  <!-- Hero photos -->
+  <div class="hero-photos">
+    <div class="photo">
+      <img src="foto2.jpeg" alt="Living room cleaned by Gallardo's" />
+      <div class="cap">Living Room</div>
+    </div>
+    <div class="photo">
+      <img src="img17.jpeg" alt="Kitchen cleaned by Gallardo's" />
+      <div class="cap">Kitchen</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-row">
+    <a class="cta cta-call" href="tel:+16193158991">📞 (619) 315-8991</a>
+    <a class="cta cta-book" href="#contact">✨ Book your cleaning today</a>
+  </div>
+
+  <!-- Services list -->
+  <section id="services">
+    <h2 class="section-title">Our <span class="accent">Services</span></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Trusted by families and businesses across San Diego County.</p>
+
+    <div class="services-card">
+      <ul>
+        <li>House Cleaning</li>
+        <li>Apartment, House, Condos &amp; Airbnb's</li>
+        <li>General or Deep Cleaning</li>
+        <li>Daily, Weekly, Bi-Weekly or Monthly Service</li>
+        <li>Commercial Cleaning</li>
+        <li>Office Cleaning</li>
+        <li>Carpet Cleaning Service</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- HOUSE CLEANING -->
+  <section id="house">
+    <div class="svc-head">
+      <span class="svc-icon">🏠</span>
+      <h2 class="section-title"><span class="accent">House</span> Cleaning Service</h2>
+    </div>
+    <div class="divider"></div>
+    <p class="section-sub">Kitchens, bathrooms, bedrooms &amp; floors — sparkling clean, every time.</p>
+
+    <div class="carousel" data-carousel>
+      <button class="arrow prev" aria-label="Previous">‹</button>
+      <button class="arrow next" aria-label="Next">›</button>
+      <div class="track">
+        <div class="slide"><img src="img.jpeg" alt="Bedroom cleaning" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><img src="img16.jpeg" alt="Kitchen cleaning" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><img src="img0.jpeg" alt="Bathroom cleaning" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><img src="img3.jpeg" alt="Bathroom sink cleaning" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img15.jpeg" alt="Kitchen before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img14.jpeg" alt="Sink before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img13.jpeg" alt="Stove top before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img8.jpeg" alt="Floor before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><img src="img6.jpeg" alt="Kitchen detail" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><img src="im2.jpeg" alt="Kitchen sink shining" /><span class="zoom-hint">🔍 Tap</span></div>
+      </div>
+      <div class="dots"></div>
+    </div>
+  </section>
+
+  <!-- OFFICE CLEANING -->
+  <section id="office">
+    <div class="svc-head">
+      <span class="svc-icon">🏢</span>
+      <h2 class="section-title"><span class="accent">Office</span> &amp; Commercial Cleaning</h2>
+    </div>
+    <div class="divider"></div>
+    <p class="section-sub">Offices, restrooms and commercial kitchens cleaned to professional standards.</p>
+
+    <div class="carousel" data-carousel>
+      <button class="arrow prev" aria-label="Previous">‹</button>
+      <button class="arrow next" aria-label="Next">›</button>
+      <div class="track">
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img10.jpeg" alt="Commercial oven before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img12.jpeg" alt="Oven deep cleaning before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img9.jpeg" alt="Commercial restroom before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+      </div>
+      <div class="dots"></div>
+    </div>
+  </section>
+
+  <!-- CARPET CLEANING -->
+  <section id="carpet">
+    <div class="svc-head">
+      <span class="svc-icon">🧼</span>
+      <h2 class="section-title"><span class="accent">Carpet</span> Cleaning Service</h2>
+    </div>
+    <div class="divider"></div>
+    <p class="section-sub">Carpets, rugs, sofas, chairs &amp; upholstery — deep cleaned and restored.</p>
+
+    <div class="carousel" data-carousel>
+      <button class="arrow prev" aria-label="Previous">‹</button>
+      <button class="arrow next" aria-label="Next">›</button>
+      <div class="track">
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="foto.jpeg" alt="Carpet before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img1.jpeg" alt="Carpet before and after living room" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><span class="badge-ba">Before / After</span><img src="img7.jpeg" alt="Rug before and after" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><img src="img4.jpeg" alt="Clean carpet" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><img src="img5.jpeg" alt="Clean sofa" /><span class="zoom-hint">🔍 Tap</span></div>
+        <div class="slide"><img src="WhatsApp-Image-2026-06-11.jpeg" alt="Sofa cleaned by Gallardo's" /><span class="zoom-hint">🔍 Tap</span></div>
+      </div>
+      <div class="dots"></div>
+    </div>
+  </section>
+
+  <!-- Family business -->
+  <section>
+    <div class="family">
+      <h3>It's a Family Business 💙💕</h3>
+      <p>Years of experience, honest work and a personal touch on every cleaning.</p>
+      <div class="year">Since 2010</div>
+    </div>
+  </section>
+
+  <!-- Service area -->
+  <section class="area">
+    <h3><span class="pin">📍</span> San Diego, CA &amp; Surrounding Areas</h3>
+    <p>We proudly serve homes and businesses across San Diego County.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="section-title">Book Your <span class="accent">Cleaning</span> Today</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Call, message or follow us — we'd love to help.</p>
+
+    <div class="contact-grid">
+      <a class="contact-item" href="tel:+16193158991">
+        <div class="ic">📞</div>
+        <div>
+          <div class="label">Call us</div>
+          <div class="value">(619) 315-8991</div>
+        </div>
+      </a>
+
+      <a class="contact-item" href="sms:+16193158991">
+        <div class="ic blue">💬</div>
+        <div>
+          <div class="label">Text us</div>
+          <div class="value">(619) 315-8991</div>
+        </div>
+      </a>
+
+      <a class="contact-item" href="mailto:Gallardoscleaning555@gmail.com">
+        <div class="ic mail">✉️</div>
+        <div>
+          <div class="label">Email</div>
+          <div class="value">Gallardoscleaning555@gmail.com</div>
+        </div>
+      </a>
+
+      <a class="contact-item" href="https://www.facebook.com/carpetandjanitorialservices" target="_blank" rel="noopener">
+        <div class="ic fb">f</div>
+        <div>
+          <div class="label">Facebook</div>
+          <div class="value">Gallardo’s House &amp; Carpet Cleaning Service</div>
+        </div>
+      </a>
+
+      <a class="contact-item" href="https://www.google.com/maps/place/Gallardo%E2%80%99s+House+%26+Carpet+Cleaning+Service/@33.0172666,-116.8460104,15z/data=!4m6!3m5!1s0x80d9558537f7752d:0xe6003d68c06fe4a0!8m2!3d33.0172666!4d-116.8460104!16s%2Fg%2F11g_z33zjj" target="_blank" rel="noopener">
+        <div class="ic blue">📍</div>
+        <div>
+          <div class="label">Find us on Google Maps</div>
+          <div class="value">San Diego, CA</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <img class="mini-logo" src="logo.PNG" alt="Gallardo's logo small" />
+    <div>© <span id="yr"></span> Gallardo's House &amp; Carpet Cleaning Service</div>
+    <div style="margin-top:4px">Family Business · San Diego, CA · Since 2010</div>
+  </footer>
+
+  <!-- Floating call button -->
+  <a class="floating-call" href="tel:+16193158991">Call Now</a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lb-count" id="lbCount">1 / 1</div>
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+    <div class="lb-img-wrap"><img id="lbImg" src="" alt="" /></div>
+    <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    /* ---------- Carousels ---------- */
+    document.querySelectorAll('[data-carousel]').forEach(carousel => {
+      const track = carousel.querySelector('.track');
+      const slides = [...carousel.querySelectorAll('.slide')];
+      const prev = carousel.querySelector('.arrow.prev');
+      const next = carousel.querySelector('.arrow.next');
+      const dotsBox = carousel.querySelector('.dots');
+
+      slides.forEach((_, i) => {
+        const d = document.createElement('span');
+        d.className = 'dot' + (i === 0 ? ' active' : '');
+        d.addEventListener('click', () => scrollToIdx(i));
+        dotsBox.appendChild(d);
+      });
+      const dots = [...dotsBox.children];
+
+      function currentIdx(){
+        const x = track.scrollLeft + track.clientWidth / 2;
+        let best = 0, bestDist = Infinity;
+        slides.forEach((s, i) => {
+          const c = s.offsetLeft + s.clientWidth / 2;
+          const d = Math.abs(c - x);
+          if (d < bestDist){ bestDist = d; best = i; }
+        });
+        return best;
+      }
+      function scrollToIdx(i){
+        i = Math.max(0, Math.min(slides.length - 1, i));
+        const s = slides[i];
+        track.scrollTo({ left: s.offsetLeft - (track.clientWidth - s.clientWidth) / 2, behavior: 'smooth' });
+      }
+      function updateUI(){
+        const i = currentIdx();
+        dots.forEach((d, k) => d.classList.toggle('active', k === i));
+        prev.disabled = i === 0;
+        next.disabled = i === slides.length - 1;
+      }
+      prev.addEventListener('click', () => scrollToIdx(currentIdx() - 1));
+      next.addEventListener('click', () => scrollToIdx(currentIdx() + 1));
+      track.addEventListener('scroll', () => { clearTimeout(track._t); track._t = setTimeout(updateUI, 80); });
+      updateUI();
+    });
+
+    /* ---------- Lightbox ---------- */
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCount = document.getElementById('lbCount');
+    const lbClose = document.getElementById('lbClose');
+    const lbPrev = document.getElementById('lbPrev');
+    const lbNext = document.getElementById('lbNext');
+
+    let lbList = [];
+    let lbIdx = 0;
+
+    document.querySelectorAll('[data-carousel]').forEach(carousel => {
+      const imgs = [...carousel.querySelectorAll('.slide img')];
+      const sources = imgs.map(i => ({ src: i.getAttribute('src'), alt: i.getAttribute('alt') || '' }));
+      imgs.forEach((img, i) => {
+        img.parentElement.addEventListener('click', e => {
+          if (e.target.closest('.arrow')) return;
+          lbList = sources;
+          lbIdx = i;
+          showLB();
+        });
+      });
+    });
+
+    function showLB(){
+      const item = lbList[lbIdx];
+      lbImg.src = item.src;
+      lbImg.alt = item.alt;
+      lbCount.textContent = (lbIdx + 1) + ' / ' + lbList.length;
+      lbPrev.style.visibility = lbList.length > 1 ? 'visible' : 'hidden';
+      lbNext.style.visibility = lbList.length > 1 ? 'visible' : 'hidden';
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLB(){
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    function navLB(dir){
+      lbIdx = (lbIdx + dir + lbList.length) % lbList.length;
+      lbImg.style.animation = 'none';
+      void lbImg.offsetWidth;
+      lbImg.style.animation = '';
+      showLB();
+    }
+    lbClose.addEventListener('click', closeLB);
+    lbPrev.addEventListener('click', () => navLB(-1));
+    lbNext.addEventListener('click', () => navLB(1));
+    lb.addEventListener('click', e => { if (e.target === lb) closeLB(); });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLB();
+      if (e.key === 'ArrowLeft') navLB(-1);
+      if (e.key === 'ArrowRight') navLB(1);
+    });
+
+    /* Swipe support on lightbox */
+    let touchX = null;
+    lb.addEventListener('touchstart', e => { touchX = e.changedTouches[0].clientX; }, {passive:true});
+    lb.addEventListener('touchend', e => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 40) navLB(dx < 0 ? 1 : -1);
+      touchX = null;
+    }, {passive:true});
+  </script>
+</body>
+</html>
