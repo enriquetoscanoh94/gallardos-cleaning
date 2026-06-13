@@ -2,7 +2,7 @@
 
 Landing page for **Gallardo's House & Carpet Cleaning Service**, a family business in San Diego, CA since 2010.
 
-**Live site:** https://enriquetoscanoh94.github.io/gallardos-cleaning/
+**Live site:** https://gallardoshousecleaning.com/
 
 ## Business
 
