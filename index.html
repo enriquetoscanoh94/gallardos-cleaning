@@ -580,6 +580,75 @@
       scroll-behavior:auto !important;
     }
   }
+
+  /* Quote form */
+  #quote{padding:8px 16px 28px}
+  .quote-card{
+    max-width:560px;margin:14px auto 0;
+    padding:22px 18px;
+    border-radius:20px;
+    background:linear-gradient(160deg, rgba(30,78,168,.28), rgba(233,76,137,.12));
+    border:1px solid rgba(255,255,255,.12);
+    box-shadow:0 18px 40px rgba(0,0,0,.35);
+  }
+  .quote-form{display:grid;gap:12px}
+  .quote-form label{
+    display:block;
+    font-size:13px;font-weight:600;
+    color:var(--pink-soft);
+    margin-bottom:6px;letter-spacing:.3px;
+  }
+  .quote-form input,
+  .quote-form select,
+  .quote-form textarea{
+    width:100%;
+    padding:12px 14px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.15);
+    background:rgba(8,21,58,.55);
+    color:var(--text);
+    font-family:inherit;font-size:15px;
+    outline:none;
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .quote-form input::placeholder,
+  .quote-form textarea::placeholder{color:rgba(205,213,239,.55)}
+  .quote-form input:focus,
+  .quote-form select:focus,
+  .quote-form textarea:focus{
+    border-color:var(--pink-2);
+    box-shadow:0 0 0 3px rgba(233,76,137,.25);
+  }
+  .quote-form select{
+    appearance:none;
+    background-image:linear-gradient(45deg, transparent 50%, var(--pink-soft) 50%),
+                     linear-gradient(135deg, var(--pink-soft) 50%, transparent 50%);
+    background-position:calc(100% - 18px) 50%, calc(100% - 13px) 50%;
+    background-size:5px 5px, 5px 5px;
+    background-repeat:no-repeat;
+    padding-right:36px;
+  }
+  .quote-form select option{background:#0b1a3a;color:var(--text)}
+  .quote-form textarea{min-height:110px;resize:vertical}
+  .quote-submit{
+    margin-top:6px;
+    width:100%;
+    padding:14px 18px;
+    border:none;border-radius:14px;
+    background:linear-gradient(135deg,#25D366,#128C7E);
+    color:#fff;font-weight:700;font-size:16px;
+    cursor:pointer;
+    box-shadow:0 10px 24px rgba(37,211,102,.35);
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .quote-submit:hover{transform:translateY(-1px);box-shadow:0 14px 28px rgba(37,211,102,.45)}
+  .quote-submit:active{transform:scale(.98)}
+  .quote-note{
+    text-align:center;
+    margin-top:10px;
+    font-size:12px;color:var(--muted);
+  }
 </style>
 </head>
 <body>
@@ -846,6 +915,51 @@
     </div>
   </section>
 
+  <!-- QUOTE FORM -->
+  <section id="quote" aria-labelledby="quote-title">
+    <h2 id="quote-title" class="section-title">Request a <span class="accent">Free Quote</span></h2>
+    <div class="divider" aria-hidden="true"></div>
+    <p class="section-sub">Fill out the form and we'll reply on WhatsApp.</p>
+
+    <div class="quote-card">
+      <form class="quote-form" id="quoteForm" novalidate>
+        <div>
+          <label for="qf-name">Full Name</label>
+          <input id="qf-name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div>
+          <label for="qf-phone">Phone</label>
+          <input id="qf-phone" name="phone" type="tel" placeholder="(619) 555-1234" required />
+        </div>
+        <div>
+          <label for="qf-email">Email</label>
+          <input id="qf-email" name="email" type="email" placeholder="you@email.com" required />
+        </div>
+        <div>
+          <label for="qf-service">Service</label>
+          <select id="qf-service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>House Cleaning</option>
+            <option>Apartment, Condo &amp; Airbnb Cleaning</option>
+            <option>General or Deep Cleaning</option>
+            <option>Commercial Cleaning</option>
+            <option>Office Cleaning</option>
+            <option>Carpet Cleaning</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label for="qf-message">Message / Details</label>
+          <textarea id="qf-message" name="message" placeholder="Tell us about your cleaning needs, address area, preferred date..." required></textarea>
+        </div>
+        <button class="quote-submit" type="submit">
+          <span aria-hidden="true">💬</span> Send via WhatsApp
+        </button>
+        <div class="quote-note">Opens WhatsApp with your message ready to send.</div>
+      </form>
+    </div>
+  </section>
+
   <!-- Footer -->
   <footer>
     <img class="mini-logo" src="logo.png" alt="" width="64" height="64" loading="lazy" decoding="async" />
@@ -992,6 +1106,35 @@
       if (Math.abs(dx) > 40) navLB(dx < 0 ? 1 : -1);
       touchX = null;
     }, {passive:true});
+
+    /* Quote form -> WhatsApp */
+    const quoteForm = document.getElementById('quoteForm');
+    if (quoteForm) {
+      quoteForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        const name = document.getElementById('qf-name').value.trim();
+        const phone = document.getElementById('qf-phone').value.trim();
+        const email = document.getElementById('qf-email').value.trim();
+        const service = document.getElementById('qf-service').value.trim();
+        const message = document.getElementById('qf-message').value.trim();
+
+        if (!name || !phone || !email || !service || !message) {
+          alert('Please fill out all fields before sending.');
+          return;
+        }
+
+        const text =
+          "Hi Gallardo's! I'd like a free quote:\n" +
+          "• Name: " + name + "\n" +
+          "• Phone: " + phone + "\n" +
+          "• Email: " + email + "\n" +
+          "• Service: " + service + "\n" +
+          "• Details: " + message;
+
+        const url = "https://wa.me/16193158991?text=" + encodeURIComponent(text);
+        window.open(url, '_blank', 'noopener');
+      });
+    }
   </script>
 </body>
 </html>
